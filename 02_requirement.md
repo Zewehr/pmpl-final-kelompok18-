@@ -1,6 +1,7 @@
 # Requirement: WadLy
 
 ## What the App Must Do
+
 | ID | Requirement                                                                          |
 | R1 |--------------------------------------------------------------------------------------|
 | R2 | The system allows users to add a new item with a title and type (book/article/video) |
